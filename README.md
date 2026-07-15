@@ -102,4 +102,3 @@ This project demonstrates how the K-Nearest Neighbors algorithm can accurately c
 
 ---
 
-⭐ If you found this project helpful, consider giving it a **Star** on GitHub!
